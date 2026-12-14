@@ -1,1 +1,4 @@
-User-agent: *\nAllow: /\n\nSitemap: https://hamsawyfacts.github.io/hamsawy-alhakaek/sitemap.xml
+User-agent: *
+Allow: /
+
+Sitemap: https://hamsawyfacts.github.io/hamsawy-alhakaek/sitemap.xml
